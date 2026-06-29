@@ -1,0 +1,4 @@
+/home/jana/client-server/build/CMakeFiles/myserver.dir
+/home/jana/client-server/build/CMakeFiles/myclient.dir
+/home/jana/client-server/build/CMakeFiles/edit_cache.dir
+/home/jana/client-server/build/CMakeFiles/rebuild_cache.dir
